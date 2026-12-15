@@ -1,0 +1,143 @@
+exp_id,timestamp,algorithm,config,metric,value,shots,seed,notes
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,key_bits,3,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,valid_keys_M,1,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,iterations,2,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,measured_success,0.946,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,theoretical_success,0.9453,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,classical_avg_queries,4.497,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,circuit_qubits,6,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,depth,374,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,gates,555,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n3,2026-12-15T18:53:01+00:00,grover,toy_cipher_n3_rounds2,cx,192,4096,42,plaintext=4 key=6 ciphertext=1
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,key_bits,4,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,valid_keys_M,1,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,iterations,3,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,measured_success,0.9648,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,theoretical_success,0.9613,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,classical_avg_queries,8.471,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,circuit_qubits,8,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,depth,751,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,gates,1166,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n4,2026-12-15T18:53:01+00:00,grover,toy_cipher_n4_rounds2,cx,420,4096,42,plaintext=2 key=12 ciphertext=12
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,key_bits,5,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,valid_keys_M,2,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,iterations,3,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,measured_success,0.9604,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,theoretical_success,0.9613,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,classical_avg_queries,11.522,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,circuit_qubits,10,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,depth,1018,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,gates,1599,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n5,2026-12-15T18:53:01+00:00,grover,toy_cipher_n5_rounds2,cx,540,4096,42,plaintext=22 key=4 ciphertext=16
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,key_bits,6,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,valid_keys_M,1,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,iterations,6,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,measured_success,0.9963,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,theoretical_success,0.9966,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,classical_avg_queries,31.541,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,circuit_qubits,12,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,depth,2535,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,gates,3946,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n6,2026-12-15T18:53:01+00:00,grover,toy_cipher_n6_rounds2,cx,1344,4096,42,plaintext=40 key=16 ciphertext=50
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,key_bits,7,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,valid_keys_M,1,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,iterations,8,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,measured_success,0.9958,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,theoretical_success,0.9956,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,classical_avg_queries,66.46,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,circuit_qubits,14,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,depth,4081,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,gates,6297,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n7,2026-12-15T18:53:02+00:00,grover,toy_cipher_n7_rounds2,cx,2144,4096,42,plaintext=17 key=88 ciphertext=101
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,key_bits,8,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,valid_keys_M,2,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,iterations,8,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,measured_success,0.9951,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,theoretical_success,0.9956,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,classical_avg_queries,85.493,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,circuit_qubits,16,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,depth,4847,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,gates,7333,4096,42,plaintext=254 key=136 ciphertext=107
+grover_scaling_n8,2026-12-15T18:53:02+00:00,grover,toy_cipher_n8_rounds2,cx,2496,4096,42,plaintext=254 key=136 ciphertext=107
+grover_iter_sweep_n6_t0,2026-12-15T18:53:04+00:00,grover,n6,iterations,0,4096,42,
+grover_iter_sweep_n6_t0,2026-12-15T18:53:04+00:00,grover,n6,measured_success,0.0173,4096,42,
+grover_iter_sweep_n6_t0,2026-12-15T18:53:04+00:00,grover,n6,theoretical_success,0.0156,4096,42,
+grover_iter_sweep_n6_t1,2026-12-15T18:53:04+00:00,grover,n6,iterations,1,4096,42,
+grover_iter_sweep_n6_t1,2026-12-15T18:53:04+00:00,grover,n6,measured_success,0.1345,4096,42,
+grover_iter_sweep_n6_t1,2026-12-15T18:53:04+00:00,grover,n6,theoretical_success,0.1348,4096,42,
+grover_iter_sweep_n6_t2,2026-12-15T18:53:04+00:00,grover,n6,iterations,2,4096,42,
+grover_iter_sweep_n6_t2,2026-12-15T18:53:04+00:00,grover,n6,measured_success,0.3479,4096,42,
+grover_iter_sweep_n6_t2,2026-12-15T18:53:04+00:00,grover,n6,theoretical_success,0.3439,4096,42,
+grover_iter_sweep_n6_t3,2026-12-15T18:53:05+00:00,grover,n6,iterations,3,4096,42,
+grover_iter_sweep_n6_t3,2026-12-15T18:53:05+00:00,grover,n6,measured_success,0.5952,4096,42,
+grover_iter_sweep_n6_t3,2026-12-15T18:53:05+00:00,grover,n6,theoretical_success,0.5914,4096,42,
+grover_iter_sweep_n6_t4,2026-12-15T18:53:05+00:00,grover,n6,iterations,4,4096,42,
+grover_iter_sweep_n6_t4,2026-12-15T18:53:05+00:00,grover,n6,measured_success,0.8171,4096,42,
+grover_iter_sweep_n6_t4,2026-12-15T18:53:05+00:00,grover,n6,theoretical_success,0.8164,4096,42,
+grover_iter_sweep_n6_t5,2026-12-15T18:53:05+00:00,grover,n6,iterations,5,4096,42,
+grover_iter_sweep_n6_t5,2026-12-15T18:53:05+00:00,grover,n6,measured_success,0.9631,4096,42,
+grover_iter_sweep_n6_t5,2026-12-15T18:53:05+00:00,grover,n6,theoretical_success,0.9635,4096,42,
+grover_iter_sweep_n6_t6,2026-12-15T18:53:05+00:00,grover,n6,iterations,6,4096,42,
+grover_iter_sweep_n6_t6,2026-12-15T18:53:05+00:00,grover,n6,measured_success,0.9961,4096,42,
+grover_iter_sweep_n6_t6,2026-12-15T18:53:05+00:00,grover,n6,theoretical_success,0.9966,4096,42,
+grover_iter_sweep_n6_t7,2026-12-15T18:53:06+00:00,grover,n6,iterations,7,4096,42,
+grover_iter_sweep_n6_t7,2026-12-15T18:53:06+00:00,grover,n6,measured_success,0.9099,4096,42,
+grover_iter_sweep_n6_t7,2026-12-15T18:53:06+00:00,grover,n6,theoretical_success,0.9074,4096,42,
+grover_iter_sweep_n6_t8,2026-12-15T18:53:06+00:00,grover,n6,iterations,8,4096,42,
+grover_iter_sweep_n6_t8,2026-12-15T18:53:06+00:00,grover,n6,measured_success,0.7202,4096,42,
+grover_iter_sweep_n6_t8,2026-12-15T18:53:06+00:00,grover,n6,theoretical_success,0.718,4096,42,
+grover_iter_sweep_n6_t9,2026-12-15T18:53:06+00:00,grover,n6,iterations,9,4096,42,
+grover_iter_sweep_n6_t9,2026-12-15T18:53:06+00:00,grover,n6,measured_success,0.4829,4096,42,
+grover_iter_sweep_n6_t9,2026-12-15T18:53:06+00:00,grover,n6,theoretical_success,0.475,4096,42,
+grover_iter_sweep_n6_t10,2026-12-15T18:53:06+00:00,grover,n6,iterations,10,4096,42,
+grover_iter_sweep_n6_t10,2026-12-15T18:53:06+00:00,grover,n6,measured_success,0.2427,4096,42,
+grover_iter_sweep_n6_t10,2026-12-15T18:53:06+00:00,grover,n6,theoretical_success,0.2381,4096,42,
+grover_iter_sweep_n6_t11,2026-12-15T18:53:07+00:00,grover,n6,iterations,11,4096,42,
+grover_iter_sweep_n6_t11,2026-12-15T18:53:07+00:00,grover,n6,measured_success,0.0625,4096,42,
+grover_iter_sweep_n6_t11,2026-12-15T18:53:07+00:00,grover,n6,theoretical_success,0.0656,4096,42,
+grover_iter_sweep_n6_t12,2026-12-15T18:53:07+00:00,grover,n6,iterations,12,4096,42,
+grover_iter_sweep_n6_t12,2026-12-15T18:53:07+00:00,grover,n6,measured_success,0.0,4096,42,
+grover_iter_sweep_n6_t12,2026-12-15T18:53:07+00:00,grover,n6,theoretical_success,0.0001,4096,42,
+grover_iter_sweep_n6_t13,2026-12-15T18:53:07+00:00,grover,n6,iterations,13,4096,42,
+grover_iter_sweep_n6_t13,2026-12-15T18:53:07+00:00,grover,n6,measured_success,0.0508,4096,42,
+grover_iter_sweep_n6_t13,2026-12-15T18:53:07+00:00,grover,n6,theoretical_success,0.0576,4096,42,
+grover_iter_sweep_n6_t14,2026-12-15T18:53:08+00:00,grover,n6,iterations,14,4096,42,
+grover_iter_sweep_n6_t14,2026-12-15T18:53:08+00:00,grover,n6,measured_success,0.228,4096,42,
+grover_iter_sweep_n6_t14,2026-12-15T18:53:08+00:00,grover,n6,theoretical_success,0.2239,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,N,15,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,a,7,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,counting_qubits,8,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,total_qubits,12,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,success_rate,1.0,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,factors,"(3, 5)",4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,orders_seen,{4: 4096},4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,depth,370,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,gates,726,4096,42,
+shor_N15_a7_compiled15,2026-12-15T18:53:27+00:00,shor,compiled15,cx,242,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,N,15,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,a,7,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,counting_qubits,8,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,total_qubits,12,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,success_rate,1.0,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,factors,"(3, 5)",4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,orders_seen,{4: 4096},4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,depth,1945,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,gates,3646,4096,42,
+shor_N15_a7_generic,2026-12-15T18:53:28+00:00,shor,generic,cx,539,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,N,21,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,a,2,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,counting_qubits,10,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,total_qubits,15,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,success_rate,0.8335,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,factors,"(3, 7)",4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,orders_seen,"{6: 3407, 60: 8, 42: 3}",4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,depth,40279,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,gates,71020,4096,42,
+shor_N21_a2_generic,2026-12-15T18:53:28+00:00,shor,generic,cx,10145,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,N,35,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,a,2,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,counting_qubits,12,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,total_qubits,18,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,success_rate,0.8298,4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,factors,"(5, 7)",4096,42,
+shor_N35_a2_generic,2026-12-15T18:53:29+00:00,shor,generic,orders_seen,"{12: 3391, 132: 3, 84: 2}",4096,42,
