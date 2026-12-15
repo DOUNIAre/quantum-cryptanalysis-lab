@@ -79,6 +79,8 @@ def shor_circuit(N, a, construction="generic", t=None):
 
 def factors_from_measurement(x, t, N, a):
     """Continued fractions -> order r -> factors. Returns (r, factors or None)."""
+    if x == 0:  # phase 0 carries no information about r
+        return None, None
     r0 = Fraction(x, 2 ** t).limit_denominator(N).denominator
     for mult in range(1, 6):
         r = r0 * mult
