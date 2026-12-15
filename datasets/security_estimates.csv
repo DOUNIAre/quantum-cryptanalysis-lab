@@ -1,0 +1,7 @@
+system,classical_security_bits(SP800-57),quantum_algorithm,logical_qubits_abstract,toffoli_gates,source
+RSA-2048,112,Shor,6189,2.62e+09,Gidney&Ekera 2019 formula 3n+0.002n lg n; 0.3n^3+0.0005n^3 lg n
+RSA-3072,128,Shor,9287,8.87e+09,Gidney&Ekera 2019 formula 3n+0.002n lg n; 0.3n^3+0.0005n^3 lg n
+ECC P-256,128,Shor (ECDLP),2330,1.29e+11,Roetteler et al. 2017 (VERIFY)
+AES-128,128,Grover,"~3,000-7,000 (all AES sizes)",2^63.7 sequential oracle calls vs 2^127 classical,Grassl et al. 2016; Jaques et al. 2020 (MAXDEPTH)
+AES-192,192,Grover,"~3,000-7,000 (all AES sizes)",2^95.7 sequential oracle calls vs 2^191 classical,Grassl et al. 2016; Jaques et al. 2020 (MAXDEPTH)
+AES-256,256,Grover,"~3,000-7,000 (all AES sizes)",2^127.7 sequential oracle calls vs 2^255 classical,Grassl et al. 2016; Jaques et al. 2020 (MAXDEPTH)
